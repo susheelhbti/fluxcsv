@@ -1,0 +1,47 @@
+
+{
+  "name": "fluxcsv",
+  "version": "2.0.1",
+  "description": "Fast streaming CSV parser for Node.js with robust quote and multiline handling",
+  "main": "index.js",
+
+  "bin": {
+    "fluxcsv": "./cli.js"
+  },
+
+  "files": [
+    "index.js",
+    "cli.js",
+    "README.md"
+  ],
+
+  "scripts": {
+    "test": "node test.js"
+  },
+
+  "keywords": [
+    "csv",
+    "parser",
+    "stream",
+    "streaming",
+    "csv-parser",
+    "dfa"
+  ],
+
+  "license": "MIT",
+
+  "engines": {
+    "node": ">=14"
+  },
+
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/susheelhbti/fluxcsv.git"
+  },
+
+  "homepage": "https://github.com/susheelhbti/fluxcsv",
+
+  "bugs": {
+    "url": "https://github.com/susheelhbti/fluxcsv/issues"
+  }
+}
